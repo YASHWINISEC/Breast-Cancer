@@ -166,6 +166,4 @@ If you use this codebase, methodology, or results in your research, please cite:
 ## 8. License
 
 This repository is licensed under the [MIT License](LICENSE). The BCMID imaging dataset is governed by its original Zenodo open-access terms (Record 15546909).
-=======
-# Breast-Cancer
->>>>>>> 3e2c229d5b4be2a6474fc4808912fa45b966b306
+
